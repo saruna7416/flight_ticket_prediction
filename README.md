@@ -10,10 +10,10 @@ The system compares the performance of **Linear Regression** and **Gradient Boos
 The model analyzes multiple features such as airline, departure time, destination, and other flight details to predict the ticket price.
 The purpose of this project is to predict airfare for flight ticket bookings using machine learning algorithms. Two algorithms were used and compared: **Linear Regression** and **Gradient Boosting Regressor**.  
 A dataset of flight ticket information was used to train and test the models. The results show that **Gradient Boosting Regressor achieved higher accuracy (82.5%) compared to Linear Regression (62.5%)**.  
-The results demonstrate that Gradient Boosting is better at capturing complex relationships in the dataset, making it more suitable for predicting flight ticket prices.
-#### User Home Page
+The results demonstrate that Gradient Boosting is better at capturing complex relationships in the dataset, making it more suitable for predicting flight ticket prices. <br>
+**User Home Page**
 <img width="250" height="200" alt="image" src="https://github.com/user-attachments/assets/208c5100-8953-4e44-9944-07887b52d432" />
-#### Data Set View
+**Data Set View**
 <img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/63f9d9a4-a6ba-4d10-9ab8-5af4e8e7d73a" />
 
 ## Project Features
